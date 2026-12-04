@@ -13,4 +13,6 @@ Sou técnica em Desenvolvimento de Sistemas. Gosto de criar interfaces web com H
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-6100B4)
-![Java em estudo](https://img.shields.io/badge/Java-em%20estudo-6D28D9)
+![Java](https://img.shields.io/badge/Java-6D28D9)
+![Flutter](https://img.shields.io/badge/Flutter-027DFD?logo=flutter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155)
