@@ -4,5 +4,5 @@ Sou técnica em Desenvolvimento de Sistemas. Gosto de criar interfaces web com H
 
 ## Meus projetos
 
-- *Portfólio pessoal* · Site responsivo em HTML e CSS que reúne minha apresentação e meus estudos de interface. [Ver repositório](https://github.com/NathielyArrudaQuerobim/meu-portifolio)
+- *Portfólio pessoal* · Site responsivo em HTML e CSS que reúne minha apresentação e meus estudos de interface, também estudo backend java. [Ver repositório](https://github.com/NathielyArrudaQuerobim/meu-portifolio)
 - *Biblioteca API* · Projeto de estudo em que exploro a organização de rotas, controladores e modelos de dados. [Ver repositório](https://github.com/NathielyArrudaQuerobim/biblioteca-api)
