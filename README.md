@@ -20,6 +20,4 @@ Sou técnica em Desenvolvimento de Sistemas. Gosto de criar interfaces web com H
 ## Linguagens nos meus repositórios
 
 ![Linguagens nos repositórios da Nathiely](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NathielyArrudaQuerobim&theme=dracula)
-## Atividade no GitHub
-
 ![Atividade da Nathiely no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NathielyArrudaQuerobim&theme=dracula)
