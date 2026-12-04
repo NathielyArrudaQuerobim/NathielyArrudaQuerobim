@@ -17,3 +17,6 @@ Sou técnica em Desenvolvimento de Sistemas. Gosto de criar interfaces web com H
 ![Java](https://img.shields.io/badge/Java-6D28D9)
 ![Flutter](https://img.shields.io/badge/Flutter-027DFD?logo=flutter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155)
+## Linguagens nos meus repositórios
+
+![Linguagens nos repositórios da Nathiely](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NathielyArrudaQuerobim&theme=dracula)
