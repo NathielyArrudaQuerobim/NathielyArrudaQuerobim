@@ -1,4 +1,4 @@
-coloca aqui # Olá, sou a Nathiely Querobim Arruda\
+# Olá, sou a Nathiely Querobim Arruda\
 \
 Sou técnica em Desenvolvimento de Sistemas. Gosto de criar interfaces web com HTML e CSS, explorar como elas se conectam a APIs e bancos de dados e estudar desenvolvimento back-end com Java.\
 \
